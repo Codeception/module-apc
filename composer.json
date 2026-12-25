@@ -17,7 +17,7 @@
     "require": {
         "php": "^8.0",
         "ext-apcu": "*",
-        "codeception/codeception": "^5.0"
+        "codeception/codeception": "^5.0 || ^6.0"
     },
     "autoload":{
         "classmap": ["src/"]
